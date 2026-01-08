@@ -1,0 +1,39 @@
+{
+  "code": "ja",
+  "messages": {
+  },
+  "screen_title": {
+    "my_page": "マイページ"
+  },
+  "common": {
+    "miru": "Miru",
+    "logged_in": "ログイン中",
+    "logout": "ログアウト",
+    "sports_vision_measurement": "スポーツビジョン測定"
+  },
+  "my_page": {
+    "id": "ID",
+    "birth_date": "生年月日",
+    "start": "スタート",
+    "change_registration_details": "登録内容変更"
+  },
+  "sign_up": {
+    "sphere_power": "球面度数",
+    "cylinder_power": "円柱度数",
+    "shaft": "軸",
+    "contact_lens_power": "コンタクトレンズ度数",
+    "right_eye": "右眼",
+    "left_eye": "左眼",
+    "save_registration_details": "登録内容保存",
+    "start": "スタート",
+    "change_registration_details": "登録内容変更",
+    "back_top_page": "トップページへ戻る",
+    "correction": "今の矯正状態はどちらですか？\n",
+    "naked_eye": "裸眼",
+    "contact_lenses": "コンタクトレンズ",
+    "back_my_page": "マイページへ戻る",
+    "wear_contact_lenses": "裸眼（コンタクトレンズ）で\nよろしいですか？",
+    "ok": "はい",
+    "no": "いいえ"
+  }
+}
